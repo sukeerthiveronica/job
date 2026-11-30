@@ -1,0 +1,163 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f5f0ff;
+    color: #333;
+}
+
+header {
+    background-color: #241044;
+    padding: 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #d7b5ff;
+}
+
+.home {
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    padding: 60px;
+    background: linear-gradient(120deg, #3c176d, #9b70d6);
+    color: white;
+}
+
+.home-content h1 {
+    font-size: 45px;
+    margin: 15px 0;
+}
+
+.home-content h2 {
+    margin-bottom: 15px;
+}
+
+.home-content p {
+    max-width: 550px;
+    line-height: 1.7;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background-color: white;
+    color: #51445e;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+section {
+    padding: 55px 40px;
+    text-align: center;
+}
+
+section h1 {
+    color: #6b6372;
+    margin-bottom: 25px;
+    font-size: 32px;
+}
+
+section p {
+    line-height: 1.8;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 600px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #00000015;
+}
+
+.card h2 {
+    color: #9e91a9;
+    margin-bottom: 12px;
+}
+
+.skills-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skills-list span {
+    background-color: #4e4556;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 25px;
+}
+
+#contact {
+    background-color: #e8dcfa;
+}
+
+footer {
+    background-color: #241044;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 700px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav ul li {
+        margin: 0;
+    }
+
+    .home {
+        padding: 35px 20px;
+    }
+
+    .home-content h1 {
+        font-size: 32px;
+    }
+}
